@@ -77,8 +77,9 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
 
 ### Contacto
 
-¿Tu negocio necesita un sistema propio? Escríbeme por Workana.
+¿Tu negocio necesita un sistema propio? Escríbeme desde mi portafolio o por Workana.
 
 <p>
+  <a href="https://cristianvaldez.netlify.app/"><img src="https://img.shields.io/badge/Mi_portafolio_%E2%86%97-16201B?style=for-the-badge" alt="Mi portafolio"/></a>
   <a href="https://www.workana.com/"><img src="https://img.shields.io/badge/Workana-Cont%C3%A1ctame-E0B26E?style=for-the-badge" alt="Workana"/></a>
 </p>
