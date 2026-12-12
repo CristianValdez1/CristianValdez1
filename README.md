@@ -1,9 +1,9 @@
-<img src="assets/banner.svg" width="100%" alt="Cristian Valdez, desarrollador web Full Stack. Construyo sistemas web a la medida de tu negocio."/>
+<a href="https://cristianvaldez.netlify.app/"><img src="assets/banner.svg" width="100%" alt="Cristian Valdez, desarrollador web Full Stack. Construyo sistemas web a la medida de tu negocio."/></a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Per%C3%BA-6E8474?style=for-the-badge" alt="Perú"/>
-  <img src="https://img.shields.io/badge/Disponible_para_freelance-E0B26E?style=for-the-badge" alt="Disponible para freelance"/>
-  <img src="https://img.shields.io/badge/Trabajo_remoto-16201B?style=for-the-badge" alt="Trabajo remoto"/>
+  <a href="https://cristianvaldez.netlify.app/"><img src="https://img.shields.io/badge/Per%C3%BA-6E8474?style=for-the-badge" alt="Perú"/></a>
+  <a href="https://cristianvaldez.netlify.app/#contacto"><img src="https://img.shields.io/badge/Disponible_para_freelance-E0B26E?style=for-the-badge" alt="Disponible para freelance"/></a>
+  <a href="https://cristianvaldez.netlify.app/#contacto"><img src="https://img.shields.io/badge/Trabajo_remoto-16201B?style=for-the-badge" alt="Trabajo remoto"/></a>
 </p>
 
 ### Sobre mí
@@ -22,7 +22,7 @@ Mi proyecto principal es un sistema de punto de venta que **una tienda agropecua
 
 Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el sistema crece por partes.
 
-<img src="assets/como-trabajo.svg" width="100%" alt="Cada módulo pasa por un ciclo: conversamos, programo, pruebo, te muestro y ajustamos."/>
+<a href="https://cristianvaldez.netlify.app/#como-trabajo"><img src="assets/como-trabajo.svg" width="100%" alt="Cada módulo pasa por un ciclo: conversamos, programo, pruebo, te muestro y ajustamos."/></a>
 
 ### Con qué trabajo
 
