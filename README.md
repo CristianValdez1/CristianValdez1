@@ -88,6 +88,5 @@ Hago **sistemas a la medida para negocios reales**. Mi proyecto principal es un 
 
 <p align="center">
   <a href="https://www.workana.com/"><img src="https://img.shields.io/badge/Workana-contratar-0E5A21?style=for-the-badge" alt="Workana"/></a>
-  <a href="mailto:cristianeloyvaldez@gmail.com"><img src="https://img.shields.io/badge/Correo-escribir-F2B100?style=for-the-badge&logo=gmail&logoColor=000" alt="Correo"/></a>
 </p>
 
