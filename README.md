@@ -64,7 +64,7 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/Ver_m%C3%A1s-6E8474?style=for-the-badge" alt="Ver más"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>Préstamos en familia</h3>
+      <h3>Préstamos y aportes</h3>
       <p>App que se instala en el celular para pedir apoyo, registrar quién aportó y confirmar cada devolución.</p>
       <p>
         <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript"/></a>
