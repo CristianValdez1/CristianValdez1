@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Cómo trabajo: entiendo tu negocio, diseño las pantallas, programo y pruebo, te muestro avances, instalo y acompaño">
+<defs>
+  <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0E5A21"/><stop offset="1" stop-color="#78BE21"/></linearGradient>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+  .riel{stroke-dasharray:960;stroke-dashoffset:960;animation:riel 2.2s .2s ease-out forwards}
+  @keyframes riel{to{stroke-dashoffset:0}}
+  .paso{opacity:0;animation:aparece .6s cubic-bezier(.2,.8,.2,1) forwards}
+  @keyframes aparece{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  .viaja{animation:viaja 7s 2.4s linear infinite;opacity:0}
+  @keyframes viaja{0%{transform:translateX(0);opacity:0}4%{opacity:1}96%{opacity:1}100%{transform:translateX(960px);opacity:0}}
+  .halo{transform-box:fill-box;transform-origin:center;animation:halo 2.8s ease-out infinite}
+  @keyframes halo{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.7);opacity:0}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}.viaja,.halo{display:none}}
+</style>
+<rect width="1200" height="250" rx="18" fill="#F6F7F2"/>
+<line x1="120" y1="98" x2="1080" y2="98" stroke="#D5DACC" stroke-width="4" stroke-linecap="round"/>
+<line class="riel" x1="120" y1="98" x2="1080" y2="98" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+<circle class="viaja" cx="120" cy="98" r="6" fill="#F2B100"/>
+
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- 1 -->
+  <g class="paso" style="animation-delay:.3s">
+    <circle cx="120" cy="98" r="40" fill="#0E5A21" class="halo" opacity=".5"/>
+    <circle cx="120" cy="98" r="40" fill="#0E5A21"/>
+    <g stroke="#F2B100" stroke-width="3"><path d="M104 96c0-9 7-15 16-15s16 6 16 15-7 14-16 14c-3 0-5 0-7-1l-7 4 2-7c-3-3-4-6-4-10z"/></g>
+    <text x="120" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#23271F" stroke="none">Entiendo</text>
+    <text x="120" y="196" text-anchor="middle" font-size="15" fill="#5E6656" stroke="none">cómo trabaja tu negocio</text>
+  </g>
+  <!-- 2 -->
+  <g class="paso" style="animation-delay:.7s">
+    <circle cx="360" cy="98" r="40" fill="#0E5A21"/>
+    <g stroke="#F2B100" stroke-width="3"><rect x="342" y="82" width="36" height="30" rx="4"/><path d="M342 92h36M352 92v20"/></g>
+    <text x="360" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#23271F" stroke="none">Diseño</text>
+    <text x="360" y="196" text-anchor="middle" font-size="15" fill="#5E6656" stroke="none">pantallas fáciles de usar</text>
+  </g>
+  <!-- 3 -->
+  <g class="paso" style="animation-delay:1.1s">
+    <circle cx="600" cy="98" r="40" fill="#0E5A21"/>
+    <g stroke="#F2B100" stroke-width="3"><path d="M588 86l-10 12 10 12M612 86l10 12-10 12M604 82l-8 32"/></g>
+    <text x="600" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#23271F" stroke="none">Programo y pruebo</text>
+    <text x="600" y="196" text-anchor="middle" font-size="15" fill="#5E6656" stroke="none">con pruebas automáticas</text>
+  </g>
+  <!-- 4 -->
+  <g class="paso" style="animation-delay:1.5s">
+    <circle cx="840" cy="98" r="40" fill="#0E5A21"/>
+    <g stroke="#F2B100" stroke-width="3"><path d="M822 98s7-12 18-12 18 12 18 12-7 12-18 12-18-12-18-12z"/><circle cx="840" cy="98" r="4"/></g>
+    <text x="840" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#23271F" stroke="none">Te muestro avances</text>
+    <text x="840" y="196" text-anchor="middle" font-size="15" fill="#5E6656" stroke="none">cada pocos días</text>
+  </g>
+  <!-- 5 -->
+  <g class="paso" style="animation-delay:1.9s">
+    <circle cx="1080" cy="98" r="40" fill="#F2B100"/>
+    <g stroke="#0A4418" stroke-width="3.4"><path d="M1064 99l10 10 22-22"/></g>
+    <text x="1080" y="172" text-anchor="middle" font-size="19" font-weight="700" fill="#23271F" stroke="none">Instalo y acompaño</text>
+    <text x="1080" y="196" text-anchor="middle" font-size="15" fill="#5E6656" stroke="none">en tu servidor o nube</text>
+  </g>
+</g>
+</svg>
