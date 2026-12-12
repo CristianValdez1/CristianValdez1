@@ -27,9 +27,9 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
 ### Con qué trabajo
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,react,js,html,css,vite&perline=8" alt="C#, .NET, PostgreSQL, React, JavaScript, HTML, CSS, Vite"/>
+  <a href="https://cristianvaldez.netlify.app/"><img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,react,js,html,css,vite&perline=8" alt="C#, .NET, PostgreSQL, React, JavaScript, HTML, CSS, Vite"/></a>
   <br/>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,github,kotlin,androidstudio,vscode&perline=7" alt="Docker, Linux, Git, GitHub, Kotlin, Android Studio, VS Code"/>
+  <a href="https://cristianvaldez.netlify.app/"><img src="https://skillicons.dev/icons?i=docker,linux,git,github,kotlin,androidstudio,vscode&perline=7" alt="Docker, Linux, Git, GitHub, Kotlin, Android Studio, VS Code"/></a>
 </p>
 
 ### Proyectos
@@ -43,10 +43,10 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       <h3>AgroCaja · punto de venta para agrotiendas</h3>
       <p>Caja por turnos, venta rápida, cobro con vuelto, boleta y factura electrónica, inventario con kardex, compras y créditos. <b>En uso real en una tienda.</b></p>
       <p>
-        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+        <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/></a>
+        <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
+        <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+        <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/></a>
       </p>
       <a href="https://agroventas-demo.netlify.app/"><img src="https://img.shields.io/badge/Probar_la_demo_%E2%86%97-16201B?style=for-the-badge" alt="Probar la demo"/></a>
       <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-6E8474?style=for-the-badge" alt="Ver código"/></a>
@@ -57,9 +57,9 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       <h3>Gestión de equipos TI</h3>
       <p>Inventario tecnológico de una institución: equipos, asignación al personal, mantenimientos y tickets de soporte.</p>
       <p>
-        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+        <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/></a>
+        <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
+        <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
       </p>
       <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/Ver_m%C3%A1s-6E8474?style=for-the-badge" alt="Ver más"/></a>
     </td>
@@ -67,8 +67,8 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       <h3>Préstamos en familia</h3>
       <p>App que se instala en el celular para pedir apoyo, registrar quién aportó y confirmar cada devolución.</p>
       <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"/>
+        <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript"/></a>
+        <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"/></a>
       </p>
       <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/Ver_m%C3%A1s-6E8474?style=for-the-badge" alt="Ver más"/></a>
     </td>
