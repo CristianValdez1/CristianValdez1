@@ -77,6 +77,21 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
   </tr>
 </table>
 
+### Código para revisar
+
+**[AgroCaja · Arquitectura en capas](https://github.com/CristianValdez1/agrocaja-arquitectura)**: así estructuro mis proyectos en .NET y React. Un módulo completo de punta a punta: capas separadas, inicio de sesión con JWT y permisos, pruebas automáticas con xUnit, GitHub Actions y Docker.
+
+<p>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/></a>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/></a>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/></a>
+  <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/xUnit-512BD4?style=flat-square" alt="xUnit"/></a>
+</p>
+
+<a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/Ver_el_c%C3%B3digo_%E2%86%97-16201B?style=for-the-badge" alt="Ver el código"/></a>
+
 ### Contacto
 
 ¿Tu negocio necesita un sistema propio? Escríbeme desde mi portafolio o por Workana.
