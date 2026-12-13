@@ -61,7 +61,8 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
         <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
         <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/></a>
       </p>
-      <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/Ver_m%C3%A1s-6E8474?style=for-the-badge" alt="Ver más"/></a>
+      <a href="https://gestiontidemo.netlify.app/"><img src="https://img.shields.io/badge/Probar_la_demo_%E2%86%97-16201B?style=for-the-badge" alt="Probar la demo"/></a>
+      <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-6E8474?style=for-the-badge" alt="Ver código"/></a>
     </td>
     <td width="50%" valign="top">
       <h3>Préstamos y aportes</h3>
@@ -70,7 +71,8 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
         <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000" alt="JavaScript"/></a>
         <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA"/></a>
       </p>
-      <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/Ver_m%C3%A1s-6E8474?style=for-the-badge" alt="Ver más"/></a>
+      <a href="https://prestamo-demo.netlify.app/"><img src="https://img.shields.io/badge/Probar_la_demo_%E2%86%97-16201B?style=for-the-badge" alt="Probar la demo"/></a>
+      <a href="https://github.com/CristianValdez1/prestamos-demo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-6E8474?style=for-the-badge" alt="Ver código"/></a>
     </td>
   </tr>
 </table>
