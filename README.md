@@ -54,8 +54,8 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Gestión de equipos TI</h3>
-      <p>Inventario tecnológico de una institución: equipos, asignación al personal, mantenimientos y tickets de soporte.</p>
+      <h3>ParqueTI · Gestión de equipos TI</h3>
+      <p>Parque informático con la ficha de cada equipo y todo su historial: asignaciones, mantenimientos, cambios de piezas y tickets.</p>
       <p>
         <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/></a>
         <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/></a>
