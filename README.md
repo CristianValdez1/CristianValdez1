@@ -50,10 +50,12 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       </p>
       <a href="https://agroventas-demo.netlify.app/"><img src="https://img.shields.io/badge/Probar_la_demo_%E2%86%97-16201B?style=for-the-badge" alt="Probar la demo"/></a>
       <a href="https://github.com/CristianValdez1/agroventas-demo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-6E8474?style=for-the-badge" alt="Ver código"/></a>
+      <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/Ver_la_arquitectura-E0B26E?style=for-the-badge" alt="Ver la arquitectura"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://gestiontidemo.netlify.app/"><img src="https://raw.githubusercontent.com/CristianValdez1/gestion-ti-demo/main/capturas/09-gestion-ti.png" alt="Ficha de un equipo en ParqueTI"/></a>
       <h3>ParqueTI · Gestión de equipos TI</h3>
       <p>Parque informático con la ficha de cada equipo y todo su historial: asignaciones, mantenimientos, cambios de piezas y tickets.</p>
       <p>
@@ -63,8 +65,10 @@ Por módulos, uno a la vez, cada uno probado. No entrego todo al final: el siste
       </p>
       <a href="https://gestiontidemo.netlify.app/"><img src="https://img.shields.io/badge/Probar_la_demo_%E2%86%97-16201B?style=for-the-badge" alt="Probar la demo"/></a>
       <a href="https://github.com/CristianValdez1/gestion-ti-demo"><img src="https://img.shields.io/badge/Ver_c%C3%B3digo-6E8474?style=for-the-badge" alt="Ver código"/></a>
+      <a href="https://github.com/CristianValdez1/agrocaja-arquitectura"><img src="https://img.shields.io/badge/Ver_la_arquitectura-E0B26E?style=for-the-badge" alt="Ver la arquitectura"/></a>
     </td>
     <td width="50%" valign="top">
+      <a href="https://prestamo-demo.netlify.app/"><img src="https://raw.githubusercontent.com/CristianValdez1/prestamos-demo/main/capturas/10-prestamos.png" alt="Tablón de préstamos y aportes"/></a>
       <h3>Préstamos y aportes</h3>
       <p>App que se instala en el celular para pedir apoyo, registrar quién aportó y confirmar cada devolución.</p>
       <p>
